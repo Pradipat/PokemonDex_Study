@@ -62,7 +62,7 @@ export default async function PokemonDetailPage({ params }) {
     return(
         <main className="mx-auto max-w-4xl px-4 py-6 md:py-10 animate-in fade-in duration-500">
             {/* Navigation */}
-            <Link href="/pokedex" className="inline-flex items-center gap-2 text-sm font-semibold text-neutral-500 hover:text-black transition-colors mb-6">
+            <Link href="/" className="inline-flex items-center gap-2 text-sm font-semibold text-neutral-500 hover:text-black transition-colors mb-6">
                 <ArrowLeft size={18} /> Back to Pokedex
             </Link>
 

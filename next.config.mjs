@@ -1,14 +1,5 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-    async redirects() {
-    return [
-      {
-        source: '/',
-        destination: '/pokedex',
-        permanent: false,
-      },
-    ];
-  },
   reactCompiler: true,
   images: {
     remotePatterns: [
