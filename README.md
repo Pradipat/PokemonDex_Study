@@ -38,6 +38,9 @@ npm install
 npm run dev
 ```
 
+### 3) Enter to /pokedex instead of /
+localhost:3000/pokedex
+
 ## Preview
 ![Preview](./public/preview/Preview1.PNG)
 ![Preview](./public/preview/Preview2.PNG)
